@@ -1,0 +1,316 @@
+/* Mohammed Zohaib Ahmed — Portfolio Stylesheet
+   Save this file as: Portfolio/style.css
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #08111f;
+    --surface: #101d30;
+    --surface-soft: #14243a;
+    --text: #e8eef7;
+    --muted: #a7b6ca;
+    --accent: #45d6c8;
+    --accent-2: #65a8ff;
+    --border: rgba(148, 173, 204, 0.18);
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0 7%;
+    background:
+        radial-gradient(circle at 12% 5%, rgba(69, 214, 200, 0.10), transparent 28rem),
+        radial-gradient(circle at 90% 18%, rgba(101, 168, 255, 0.10), transparent 30rem),
+        var(--bg);
+    color: var(--text);
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+/* Header and welcome area */
+body > center:first-of-type {
+    margin: 0 -8.2%;
+    padding: 68px 7% 48px;
+    background: linear-gradient(135deg, #10253b, #0d1a2b 55%, #123344);
+    border-bottom: 1px solid var(--border);
+}
+
+body > center:first-of-type h1 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+}
+
+body > center:first-of-type h3 {
+    margin: 10px 0;
+    color: var(--accent);
+    font-size: 1.08rem;
+    font-weight: 600;
+}
+
+body > center:first-of-type p {
+    color: var(--muted);
+}
+
+body > center:nth-of-type(2) {
+    margin: 35px 0 48px;
+    padding: 38px 28px;
+    background: linear-gradient(135deg, rgba(69, 214, 200, 0.09), rgba(101, 168, 255, 0.08));
+    border: 1px solid var(--border);
+    border-radius: 22px;
+}
+
+body > center:nth-of-type(2) h2 {
+    margin-top: 0;
+    color: #fff;
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+body > center:nth-of-type(2) h3 {
+    color: var(--accent);
+}
+
+/* Headings and content */
+h2[id] {
+    margin: 54px 0 18px;
+    padding: 13px 18px;
+    color: #f5fbff;
+    background: linear-gradient(90deg, rgba(69, 214, 200, 0.13), transparent);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+}
+
+h3 {
+    margin-top: 28px;
+    color: #d9e9fb;
+}
+
+p, li {
+    color: var(--muted);
+}
+
+b, strong {
+    color: #f1f6fc;
+}
+
+ul, ol {
+    padding-left: 28px;
+}
+
+li {
+    padding: 4px 0;
+}
+
+li::marker {
+    color: var(--accent);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    margin: 24px 0;
+    border: 1px solid var(--border) !important;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    overflow: hidden;
+    background: var(--surface);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+caption {
+    padding: 12px;
+    color: var(--accent);
+    font-size: 1.05rem;
+}
+
+th, td {
+    padding: 14px 16px !important;
+    border: 0 !important;
+    border-bottom: 1px solid var(--border) !important;
+    border-right: 1px solid var(--border) !important;
+    vertical-align: top;
+}
+
+th {
+    color: #f7fbff;
+    background: #1a3049;
+    font-weight: 700;
+}
+
+td {
+    color: var(--muted);
+}
+
+tr:last-child td {
+    border-bottom: 0 !important;
+}
+
+th:last-child, td:last-child {
+    border-right: 0 !important;
+}
+
+tr:nth-child(even) td {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+tr:hover td {
+    background: rgba(69, 214, 200, 0.055);
+}
+
+/* Links and buttons */
+a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #a0fff3;
+    text-decoration: underline;
+}
+
+button {
+    margin: 5px 3px;
+    padding: 10px 17px;
+    color: #071521;
+    background: linear-gradient(135deg, var(--accent), #7de6dc);
+    border: 0;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 16px rgba(69, 214, 200, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 9px 22px rgba(69, 214, 200, 0.24);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Project sections */
+h3[id^="project"] {
+    margin-top: 42px;
+    padding: 18px 20px;
+    color: #fff;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent-2);
+    border-radius: 12px;
+    line-height: 1.5;
+}
+
+h3[id^="project"] + p {
+    margin-top: 18px;
+}
+
+/* Back-to-top links aligned right in the original HTML */
+p[align="right"] {
+    margin: 20px 0 35px;
+}
+
+/* Dividers and footer */
+hr {
+    height: 1px;
+    margin: 42px 0;
+    border: 0;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+}
+
+body > center:last-of-type {
+    margin: 50px -8.2% 0;
+    padding: 38px 7%;
+    background: #0d1929;
+    border-top: 1px solid var(--border);
+}
+
+body > center:last-of-type h3 {
+    margin-top: 0;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+body > center:last-of-type p {
+    color: var(--muted);
+}
+
+body > center:last-of-type a {
+    display: inline-block;
+    margin: 4px 5px;
+}
+
+/* Keyboard accessibility */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    body {
+        padding: 0 5%;
+        font-size: 15px;
+    }
+
+    body > center:first-of-type,
+    body > center:last-of-type {
+        margin-left: -5.6%;
+        margin-right: -5.6%;
+    }
+
+    body > center:first-of-type {
+        padding: 48px 5% 34px;
+    }
+
+    body > center:nth-of-type(2) {
+        padding: 28px 17px;
+    }
+
+    body > center:first-of-type button,
+    body > center:nth-of-type(2) button {
+        margin: 5px 2px;
+        padding: 9px 12px;
+        font-size: 0.82rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+    }
+
+    th, td {
+        min-width: 115px;
+        padding: 11px 12px !important;
+    }
+
+    h2[id] {
+        margin-top: 38px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
